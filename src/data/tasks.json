@@ -1,0 +1,66 @@
+[
+    {
+        "id": "22f96ec0-9289-47c4-bb7c-e0823cb474f7",
+        "text": "assignment 3",
+        "is_completed": false,
+        "category": "School",
+        "due_date": null,
+        "priority": "Medium"
+    },
+    {
+        "id": "64ea7608-266a-483a-8491-9ec6271cf29a",
+        "text": "complete the productivity planner app",
+        "is_completed": false,
+        "category": "Personal",
+        "due_date": null,
+        "priority": "Medium"
+    },
+    {
+        "id": "a582299c-1361-4760-a3fe-987e3325a31e",
+        "text": "find a job",
+        "is_completed": false,
+        "category": "Work",
+        "due_date": null,
+        "priority": "Medium"
+    },
+    {
+        "id": "e67b48d9-3e22-4bc3-8065-7b0d6dacb5cd",
+        "text": "homework",
+        "is_completed": false,
+        "category": "Uncategorized",
+        "due_date": null,
+        "priority": "Medium"
+    },
+    {
+        "id": "5d81e826-fe5a-431b-9ddf-fd0ba4212384",
+        "text": "job",
+        "is_completed": false,
+        "category": "Uncategorized",
+        "due_date": null,
+        "priority": "Medium"
+    },
+    {
+        "id": "1a82f738-b097-4b6a-8829-340ed29621c7",
+        "text": "prayer",
+        "is_completed": false,
+        "category": "Uncategorized",
+        "due_date": null,
+        "priority": "Medium"
+    },
+    {
+        "id": "14549f64-e5e6-482a-9520-166b5547ef86",
+        "text": "watching videos",
+        "is_completed": false,
+        "category": "Uncategorized",
+        "due_date": null,
+        "priority": "Medium"
+    },
+    {
+        "id": "5b62a8be-83ac-4d8e-9fb3-2e39d6d12eb0",
+        "text": "working out",
+        "is_completed": false,
+        "category": "Uncategorized",
+        "due_date": null,
+        "priority": "Medium"
+    }
+]
