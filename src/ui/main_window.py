@@ -53,18 +53,19 @@ class MainWindow(ctk.CTk):
         # Current filter state
         self.current_category_filter = "All"
         self.current_status_filter = "All"
+        self.current_priority_filter = "All"
         
         # Load saved tasks
         self.refresh_task_list()
     
-    def add_task(self, task_text, category):
+    def add_task(self, task_text, category, priority, due_date):
         new_task = {
             'id': str(uuid.uuid4()),
             'text': task_text,
             'is_completed': False,
             'category': category,
-            'due_date': None,
-            'priority': 'Medium'
+            'due_date': due_date,
+            'priority': priority
         }
         self.saved_tasks.append(new_task)
         self.data_manager.save_tasks(self.saved_tasks)
@@ -83,17 +84,22 @@ class MainWindow(ctk.CTk):
         self.data_manager.save_tasks(self.saved_tasks)
         self.refresh_task_list()
     
-    def apply_filters(self, category_filter, status_filter):
+    def apply_filters(self, category_filter, priority_filter, status_filter):
         self.current_category_filter = category_filter
+        self.current_priority_filter = priority_filter
         self.current_status_filter = status_filter
         self.refresh_task_list()
-    
+
     def get_filtered_tasks(self):
         filtered_tasks = self.saved_tasks.copy()
         
         # Apply category filter
         if self.current_category_filter != "All":
             filtered_tasks = [task for task in filtered_tasks if task['category'] == self.current_category_filter]
+        
+        # Apply priority filter
+        if self.current_priority_filter != "All":
+            filtered_tasks = [task for task in filtered_tasks if task['priority'] == self.current_priority_filter]
         
         # Apply status filter
         if self.current_status_filter == "Completed":

@@ -24,6 +24,14 @@
         "priority": "Medium"
     },
     {
+        "id": "68afae2f-0c12-4112-be40-8e9f65ab1f5d",
+        "text": "go home",
+        "is_completed": false,
+        "category": "Uncategorized",
+        "due_date": null,
+        "priority": "Low"
+    },
+    {
         "id": "e67b48d9-3e22-4bc3-8065-7b0d6dacb5cd",
         "text": "homework",
         "is_completed": false,
@@ -48,6 +56,14 @@
         "priority": "Medium"
     },
     {
+        "id": "b181311b-ec63-440c-a927-31db28ee9d3d",
+        "text": "test",
+        "is_completed": false,
+        "category": "Errands",
+        "due_date": null,
+        "priority": "Low"
+    },
+    {
         "id": "14549f64-e5e6-482a-9520-166b5547ef86",
         "text": "watching videos",
         "is_completed": false,
@@ -62,5 +78,21 @@
         "category": "Uncategorized",
         "due_date": null,
         "priority": "Medium"
+    },
+    {
+        "id": "b555cb38-1b94-43b3-a6e7-b7e6c1ea98ba",
+        "text": "test",
+        "is_completed": false,
+        "category": "Uncategorized",
+        "due_date": null,
+        "priority": "High"
+    },
+    {
+        "id": "28abf0e8-2d78-48ce-9a0a-aeb9c192b782",
+        "text": "tsetsets",
+        "is_completed": false,
+        "category": "Uncategorized",
+        "due_date": null,
+        "priority": "Critical"
     }
 ]
